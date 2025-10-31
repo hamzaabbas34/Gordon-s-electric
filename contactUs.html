@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Contact Us</title>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+			rel="stylesheet" />
+		<script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap"
+			rel="stylesheet" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet" />
+		<link rel="stylesheet" href="./style/main.css" />
+
+		<style>
+			.mainImageContainer {
+				width: 100%;
+				min-height: 700px;
+				background-image: linear-gradient(
+						0deg,
+						rgba(15, 15, 15, 0.65) 0%,
+						rgba(15, 15, 15, 0.65) 100%
+					),
+					url("./assets/image/image.svg");
+				background-size: cover;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				flex-direction: column;
+				gap: 25px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="followlinkscolor">
+			<div
+				class="followlinks container d-flex justify-content-between flex-wrap py-2">
+				<div class="d-flex align-items-center">
+					<p class="mb-0 me-2">Follow us on:</p>
+					<div class="soicalmedialinks d-flex gap-2">
+						<a href="https://facebook.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:facebook"></span>
+							</div>
+						</a>
+						<a href="https://instagram.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:instagram"></span>
+							</div>
+						</a>
+						<a href="https://linkedin.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:linkedin"></span>
+							</div>
+						</a>
+						<a href="https://twitter.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:twitter"></span>
+							</div>
+						</a>
+					</div>
+				</div>
+
+				<div class="d-flex align-items-center text-white flex-wrap gap-2">
+					<div class="d-flex align-items-center">
+						<div class="icondive me-2">
+							<span class="iconify" data-icon="mdi:email-outline"></span>
+						</div>
+						<a
+							href="mailto:info@gordonelectricltd.com"
+							class="text-white text-decoration-none me-4">
+							info@gordonelectricltd.com
+						</a>
+					</div>
+					<div class="d-flex align-items-center">
+						<div class="icondive me-2">
+							<span class="iconify" data-icon="mdi:phone"></span>
+						</div>
+						<a href="tel:+16499464726" class="text-white text-decoration-none">
+							(649) 946-4726
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Navbar -->
+		<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+			<div class="container">
+				<a class="navbar-brand" href="./index.html">
+					<img src="./assets/image/image 231.svg" alt="Logo" class="logo" />
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarNav"
+					aria-controls="navbarNav"
+					aria-expanded="false"
+					aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<div
+					class="collapse navbar-collapse justify-content-end"
+					id="navbarNav">
+					<ul class="navbar-nav align-items-lg-center">
+						<li class="nav-item">
+							<a class="nav-link" href="./index.html">Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#about">About Us</a>
+						</li>
+						<li class="nav-item dropdown">
+							<a
+								class="nav-link dropdown-toggle"
+								href="#"
+								id="servicesDropdown"
+								role="button"
+								data-bs-toggle="dropdown"
+								aria-expanded="false">
+								Services
+							</a>
+							<ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+								<li>
+									<a class="dropdown-item nav-link" href="./mechanical.html"
+										>Mechanical</a
+									>
+								</li>
+								<li>
+									<a class="dropdown-item nav-link" href="./electrical.html"
+										>Electrical</a
+									>
+								</li>
+								<li>
+									<a class="dropdown-item nav-link" href="./fireProtection.html"
+										>Fire Protection</a
+									>
+								</li>
+								<li>
+									<a class="dropdown-item nav-link" href="./plumbing.html"
+										>Plumbing</a
+									>
+								</li>
+								<li>
+									<a
+										class="dropdown-item nav-link"
+										href="./powerDistribution.html"
+										>Power Distribution</a
+									>
+								</li>
+							</ul>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="./ourteam.html">Our Team</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="./ourproject.html">Projects</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="./contactUs.html">Contact Us</a>
+						</li>
+					</ul>
+
+					<!-- Get in Touch button triggers modal -->
+					<div class="ms-lg-3 mt-3 mt-lg-0">
+						<button
+							class="getintouch-btn btn btn-primary"
+							data-bs-toggle="modal"
+							data-bs-target="#contactModal">
+							Get in Touch
+						</button>
+					</div>
+				</div>
+			</div>
+		</nav>
+
+		<!-- Contact Modal -->
+		<div
+			class="modal fade"
+			id="contactModal"
+			tabindex="-1"
+			aria-labelledby="contactModalLabel"
+			aria-hidden="true">
+			<div class="modal-dialog modal-dialog-centered">
+				<div class="modal-content">
+					<!-- Modal Header -->
+					<div class="modal-header text-white">
+						<h5 class="modal-title" id="contactModalLabel">Contact Us</h5>
+						<button
+							type="button"
+							class="btn-close btn-close-white"
+							data-bs-dismiss="modal"
+							aria-label="Close"></button>
+					</div>
+
+					<!-- Modal Body -->
+					<div class="modal-body">
+						<form id="contactForm">
+							<!-- Name -->
+							<div class="mb-3">
+								<label for="userName" class="form-label">Full Name</label>
+								<input
+									type="text"
+									class="form-control"
+									id="userName"
+									placeholder="Enter your name"
+									required />
+							</div>
+
+							<!-- Email -->
+							<div class="mb-3">
+								<label for="userEmail" class="form-label">Email Address</label>
+								<input
+									type="email"
+									class="form-control"
+									id="userEmail"
+									placeholder="Enter your email"
+									required />
+							</div>
+
+							<!-- Phone (extra field) -->
+							<div class="mb-3">
+								<label for="userPhone" class="form-label">Phone Number</label>
+								<input
+									type="tel"
+									class="form-control"
+									id="userPhone"
+									placeholder="Enter your phone number" />
+							</div>
+
+							<!-- Message -->
+							<div class="mb-3">
+								<label for="userMessage" class="form-label">Message</label>
+								<textarea
+									class="form-control"
+									id="userMessage"
+									rows="4"
+									placeholder="Write your message here"></textarea>
+							</div>
+						</form>
+					</div>
+
+					<!-- Modal Footer -->
+					<div class="modal-footer">
+						<button
+							type="button"
+							class="btn btn-secondary"
+							data-bs-dismiss="modal">
+							Close
+						</button>
+						<button type="submit" form="contactForm" class="btn bsdfsd">
+							Send Message
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="mainImageContainer">
+			<h2>Contact Us</h2>
+			<p>
+				Contact us today to get reliable Mechanical, Electrical, Plumbing, Fire
+				Protection, and Power Distribution services
+			</p>
+		</div>
+		<div class="bacroundbalsd">
+			<div class="container">
+				<div class="contactheadingContent">
+					<h2>Get in Touch</h2>
+					<p>
+						Ready to power your next project? Contact our expert team today.
+					</p>
+				</div>
+				<div class="mainOfficeparentdiv">
+					<div class="offies">
+						<div class="iconcontainer">
+							<div class="iconsss">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="42"
+									height="42"
+									viewBox="0 0 42 42"
+									fill="none">
+									<path
+										d="M24.5 38.5V14M24.5 38.5H14C9.051 38.5 6.57475 38.5 5.03825 36.9618C3.5 35.4253 3.5 32.949 3.5 28V14C3.5 9.051 3.5 6.57475 5.03825 5.03825C6.57475 3.5 9.051 3.5 14 3.5C18.949 3.5 21.4253 3.5 22.9618 5.03825C24.5 6.57475 24.5 9.051 24.5 14M24.5 38.5H31.5C34.8005 38.5 36.449 38.5 37.4745 37.4745C38.5 36.449 38.5 34.8005 38.5 31.5V21C38.5 17.6995 38.5 16.051 37.4745 15.0255C36.449 14 34.8005 14 31.5 14H24.5M11.375 19.25H9.625M18.375 19.25H16.625M11.375 12.25H9.625M11.375 26.25H9.625M18.375 12.25H16.625M18.375 26.25H16.625M32.375 26.25H30.625M32.375 19.25H30.625"
+										stroke="#005E88"
+										stroke-width="1.5"
+										stroke-linecap="round" />
+								</svg>
+							</div>
+							<h5>Main Office</h5>
+						</div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="34"
+									height="34"
+									viewBox="0 0 34 34"
+									fill="none">
+									<path
+										d="M9.06711 6.74339C11.1784 4.67434 14.0209 3.52208 16.977 3.53701C19.933 3.55194 22.7638 4.73285 24.854 6.82313C26.9443 8.9134 28.1252 11.7441 28.1402 14.7002C28.1551 17.6563 27.0028 20.4988 24.9338 22.6101L19.0036 28.5402C18.4723 29.0714 17.7517 29.3698 17.0004 29.3698C16.2491 29.3698 15.5286 29.0714 14.9973 28.5402L9.06711 22.6101C6.9632 20.5059 5.78125 17.6523 5.78125 14.6767C5.78125 11.7012 6.9632 8.84752 9.06711 6.74339Z"
+										stroke="#005E88"
+										stroke-width="1.5"
+										stroke-linejoin="round" />
+									<path
+										d="M17 18.9268C19.3472 18.9268 21.25 17.024 21.25 14.6768C21.25 12.3295 19.3472 10.4268 17 10.4268C14.6528 10.4268 12.75 12.3295 12.75 14.6768C12.75 17.024 14.6528 18.9268 17 18.9268Z"
+										stroke="#005E88"
+										stroke-width="1.5"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+								</svg>
+							</div>
+							<p>34 Old Airport Rd.</p>
+						</div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="34"
+									height="34"
+									viewBox="0 0 34 34"
+									fill="none">
+									<path
+										d="M9.06711 6.74339C11.1784 4.67434 14.0209 3.52208 16.977 3.53701C19.933 3.55194 22.7638 4.73285 24.854 6.82313C26.9443 8.9134 28.1252 11.7441 28.1402 14.7002C28.1551 17.6563 27.0028 20.4988 24.9338 22.6101L19.0036 28.5402C18.4723 29.0714 17.7517 29.3698 17.0004 29.3698C16.2491 29.3698 15.5286 29.0714 14.9973 28.5402L9.06711 22.6101C6.9632 20.5059 5.78125 17.6523 5.78125 14.6767C5.78125 11.7012 6.9632 8.84752 9.06711 6.74339Z"
+										stroke="#005E88"
+										stroke-width="1.5"
+										stroke-linejoin="round" />
+									<path
+										d="M17 18.9268C19.3472 18.9268 21.25 17.024 21.25 14.6768C21.25 12.3295 19.3472 10.4268 17 10.4268C14.6528 10.4268 12.75 12.3295 12.75 14.6768C12.75 17.024 14.6528 18.9268 17 18.9268Z"
+										stroke="#005E88"
+										stroke-width="1.5"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+								</svg>
+							</div>
+							<p>Williams Plaza, Building C</p>
+						</div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="34"
+									height="34"
+									viewBox="0 0 34 34"
+									fill="none">
+									<path
+										d="M9.06711 6.74339C11.1784 4.67434 14.0209 3.52208 16.977 3.53701C19.933 3.55194 22.7638 4.73285 24.854 6.82313C26.9443 8.9134 28.1252 11.7441 28.1402 14.7002C28.1551 17.6563 27.0028 20.4988 24.9338 22.6101L19.0036 28.5402C18.4723 29.0714 17.7517 29.3698 17.0004 29.3698C16.2491 29.3698 15.5286 29.0714 14.9973 28.5402L9.06711 22.6101C6.9632 20.5059 5.78125 17.6523 5.78125 14.6767C5.78125 11.7012 6.9632 8.84752 9.06711 6.74339Z"
+										stroke="#005E88"
+										stroke-width="1.5"
+										stroke-linejoin="round" />
+									<path
+										d="M17 18.9268C19.3472 18.9268 21.25 17.024 21.25 14.6768C21.25 12.3295 19.3472 10.4268 17 10.4268C14.6528 10.4268 12.75 12.3295 12.75 14.6768C12.75 17.024 14.6528 18.9268 17 18.9268Z"
+										stroke="#005E88"
+										stroke-width="1.5"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+								</svg>
+							</div>
+							<p>Providenciales</p>
+						</div>
+						<div class="linesdov"></div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="30"
+									height="30"
+									viewBox="0 0 30 30"
+									fill="none">
+									<path
+										d="M27.9496 22.8359C26.8951 21.7734 24.3411 20.2228 23.1019 19.5979C21.4883 18.7851 21.3555 18.7187 20.0871 19.661C19.2411 20.2899 18.6786 20.8517 17.6885 20.6405C16.6984 20.4293 14.5468 19.2387 12.6629 17.3607C10.7789 15.4827 9.51921 13.2687 9.30737 12.2819C9.09554 11.2952 9.66663 10.7393 10.2895 9.89132C11.1674 8.69601 11.101 8.49679 10.3506 6.88312C9.76557 5.62804 8.16983 3.09796 7.10335 2.04874C5.96249 0.921831 5.96249 1.12105 5.22737 1.42652C4.62888 1.67827 4.05472 1.98436 3.5121 2.34093C2.4496 3.04683 1.85991 3.6332 1.44753 4.51441C1.03515 5.39562 0.849873 7.46152 2.97952 11.3303C5.10917 15.1992 6.60331 17.1774 9.69585 20.2613C12.7884 23.3452 15.1664 25.0034 18.6428 26.9531C22.9432 29.3616 24.5928 28.8921 25.4766 28.4804C26.3605 28.0687 26.9495 27.4843 27.6567 26.4218C28.0142 25.8801 28.321 25.3066 28.5732 24.7086C28.8793 23.9761 29.0785 23.9761 27.9496 22.8359Z"
+										stroke="#005E88"
+										stroke-miterlimit="10" />
+								</svg>
+							</div>
+							<p>(649) 946-4726</p>
+						</div>
+					</div>
+					<div class="connect">
+						<div class="iconcontainer">
+							<div class="iconsss">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="40"
+									height="40"
+									viewBox="0 0 1024 1024">
+									<path
+										fill="#005E88"
+										d="M997.795 1002.43H789.769c-14.715 0-26.607-11.892-26.607-26.607V640.806c0-114.898-59.263-114.898-78.816-114.898c-52.611 0-74.986 41.525-82.243 59.466c-3.427 8.064-5.04 21.77-5.04 40.921v349.732c0 14.715-11.892 26.607-26.606 26.607H362.23c-7.055 0-13.909-2.822-18.948-7.86s-7.861-11.895-7.66-18.95c0-5.643 2.822-567.432 0-624.881c-.403-7.257 2.217-14.312 7.257-19.553s11.893-8.265 19.35-8.265h208.228c14.714 0 26.607 11.892 26.607 26.607v15.723c35.074-31.244 85.669-57.046 161.058-57.046c166.702 0 266.28 115.3 266.28 308.409v359.005c0 14.715-11.893 26.607-26.607 26.607m-181.418-53.214l155.012-.004V616.815c0-162.268-77.606-255.193-213.065-255.193c-90.507 0-134.45 45.153-162.066 86.476c-3.225 10.885-13.506 18.949-25.6 18.949h-1.41c-9.677 0-18.546-5.242-23.181-13.707c-3.628-6.653-4.435-14.313-2.016-21.368v-55.835H389.443c1.411 111.068 0 470.477-.403 572.877h154.809V626.09c0-26.809 2.822-46.16 8.869-60.875c23.383-57.852 72.566-92.724 131.427-92.724c83.855 0 132.03 61.28 132.03 168.113v308.611h.204zm-569.246 53.21H38.904c-14.715 0-26.607-11.892-26.607-26.607V349.73c0-14.715 11.892-26.608 26.607-26.608h208.227c14.715 0 26.607 11.893 26.607 26.607V975.82c0 14.715-11.892 26.608-26.607 26.608zM65.513 949.213h155.01V376.336H65.514zm77.605-658.344l-1.412-.001c-82.041 0-141.707-56.844-141.707-135.055c0-78.009 60.674-134.854 144.529-134.854c82.444 0 141.305 55.231 142.918 134.249c0 78.816-60.674 135.66-144.328 135.66zm1.41-216.492c-54.627 0-91.313 32.857-91.313 81.639c0 47.974 36.284 81.637 88.492 81.637h1.41c54.426 0 91.112-32.857 91.112-81.638c-1.008-49.386-36.283-81.638-89.701-81.638" />
+								</svg>
+							</div>
+							<h5>Connect With Us</h5>
+						</div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="32"
+									height="32"
+									viewBox="0 0 32 32"
+									fill="none">
+									<path
+										d="M12.4893 3H12.5333C12.7985 3 13.0529 3.10536 13.2404 3.29289C13.428 3.48043 13.5333 3.73478 13.5333 4C13.5333 4.26522 13.428 4.51957 13.2404 4.70711C13.0529 4.89464 12.7985 5 12.5333 5C11.024 5 9.95067 5 9.112 5.06933C8.28533 5.136 7.772 5.26533 7.36533 5.472C6.55018 5.88741 5.88741 6.55018 5.472 7.36533C5.26533 7.772 5.13733 8.28533 5.06933 9.112C5.00133 9.952 5 11.024 5 12.5333V19.4667C5 20.9773 5 22.0493 5.06933 22.888C5.136 23.7147 5.26533 24.228 5.472 24.6347C5.88741 25.4498 6.55018 26.1126 7.36533 26.528C7.772 26.7347 8.28533 26.8627 9.112 26.9307C9.952 26.9987 11.024 27 12.5333 27H19.4667C20.9773 27 22.0493 27 22.888 26.9307C23.7147 26.864 24.228 26.7347 24.6347 26.528C25.4498 26.1126 26.1126 25.4498 26.528 24.6347C26.7347 24.228 26.8627 23.7147 26.9307 22.888C26.9987 22.048 27 20.976 27 19.4667V18C27 17.7348 27.1054 17.4804 27.2929 17.2929C27.4804 17.1054 27.7348 17 28 17C28.2652 17 28.5196 17.1054 28.7071 17.2929C28.8946 17.4804 29 17.7348 29 18V19.5107C29 20.9667 29 22.1213 28.924 23.0507C28.8467 24.0027 28.684 24.8067 28.3107 25.5427C27.7032 26.734 26.7343 27.7025 25.5427 28.3093C24.8067 28.684 24.0027 28.8467 23.0507 28.924C22.1213 29 20.9667 29 19.5107 29H12.4893C11.0333 29 9.87867 29 8.94933 28.924C7.99733 28.8467 7.19333 28.684 6.45867 28.3107C5.26685 27.7034 4.29789 26.7345 3.69067 25.5427C3.316 24.8067 3.15333 24.0027 3.076 23.0507C3 22.1213 3 20.9667 3 19.5107V12.4893C3 11.0333 3 9.87867 3.076 8.94933C3.15333 7.99733 3.316 7.19333 3.68933 6.45867C4.2969 5.26665 5.26636 4.29766 6.45867 3.69067C7.192 3.316 7.99733 3.15333 8.94933 3.076C9.87867 3 11.0333 3 12.4893 3ZM18 4C18 3.73478 18.1054 3.48043 18.2929 3.29289C18.4804 3.10536 18.7348 3 19 3H28C28.2652 3 28.5196 3.10536 28.7071 3.29289C28.8946 3.48043 29 3.73478 29 4V13C29 13.2652 28.8946 13.5196 28.7071 13.7071C28.5196 13.8946 28.2652 14 28 14C27.7348 14 27.4804 13.8946 27.2929 13.7071C27.1054 13.5196 27 13.2652 27 13V6.41333L17.7067 15.7067C17.6151 15.8049 17.5047 15.8837 17.3821 15.9384C17.2594 15.993 17.127 16.0224 16.9927 16.0248C16.8584 16.0272 16.7251 16.0025 16.6005 15.9522C16.476 15.9019 16.3629 15.827 16.268 15.7321C16.173 15.6371 16.0981 15.524 16.0478 15.3995C15.9975 15.2749 15.9728 15.1416 15.9752 15.0073C15.9776 14.873 16.007 14.7406 16.0616 14.6179C16.1163 14.4953 16.1951 14.3849 16.2933 14.2933L25.5867 5H19C18.7348 5 18.4804 4.89464 18.2929 4.70711C18.1054 4.51957 18 4.26522 18 4Z"
+										fill="#0D769B" />
+								</svg>
+							</div>
+							<p class="my-textunderline">Linkdin Company Profile</p>
+						</div>
+						<button class="mainBtn"><a href="#"> Follow us </a></button>
+					</div>
+				</div>
+				<div class="myconnects">
+					<div class="connects">
+						<div class="iconcontainer">
+							<div class="iconsss">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="40"
+									height="40"
+									viewBox="0 0 24 24">
+									<path
+										fill="#005E88"
+										d="M5 5h13a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3m0 1c-.5 0-.94.17-1.28.47l7.78 5.03l7.78-5.03C18.94 6.17 18.5 6 18 6zm6.5 6.71L3.13 7.28C3.05 7.5 3 7.75 3 8v9a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2V8c0-.25-.05-.5-.13-.72z" />
+								</svg>
+							</div>
+							<h5>General Inquiries</h5>
+						</div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="34"
+									height="34"
+									viewBox="0 0 24 24">
+									<path
+										fill="#005E88"
+										d="M5 5h13a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3m0 1c-.5 0-.94.17-1.28.47l7.78 5.03l7.78-5.03C18.94 6.17 18.5 6 18 6zm6.5 6.71L3.13 7.28C3.05 7.5 3 7.75 3 8v9a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2V8c0-.25-.05-.5-.13-.72z" />
+								</svg>
+							</div>
+							<p class="text-break">info@gordonelectricltd.com</p>
+						</div>
+						<button class="mainBtn"><a href="#"> Send Emial </a></button>
+					</div>
+					<div class="connects">
+						<div class="iconcontainer">
+							<div class="iconsss">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="45"
+									height="45"
+									viewBox="0 0 45 45"
+									fill="none">
+									<path
+										d="M39.375 39.375H5.625V35.625C5.625 33.75 7.5 31.875 9.375 31.875H35.625C37.5 31.875 39.375 33.75 39.375 35.625V39.375Z"
+										stroke="#004760"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+									<path
+										d="M11.25 31.875L22.5 3.75L33.75 31.875"
+										stroke="#004760"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+									<path
+										d="M15 22.5L23.4375 17.8125"
+										stroke="#004760"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+									<path
+										d="M11.25 30L25.3125 22.5"
+										stroke="#004760"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+									<path
+										d="M17.8125 31.875L27.1875 27.1875"
+										stroke="#004760"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+								</svg>
+							</div>
+							<h5>Connect With Us</h5>
+						</div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="34"
+									height="34"
+									viewBox="0 0 24 24">
+									<path
+										fill="#005E88"
+										d="M5 5h13a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3m0 1c-.5 0-.94.17-1.28.47l7.78 5.03l7.78-5.03C18.94 6.17 18.5 6 18 6zm6.5 6.71L3.13 7.28C3.05 7.5 3 7.75 3 8v9a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2V8c0-.25-.05-.5-.13-.72z" />
+								</svg>
+							</div>
+							<p class="text-break">Linley@gordonelectricltd.com</p>
+						</div>
+						<button class="mainBtn"><a href="#"> Contact Linley </a></button>
+					</div>
+					<div class="connects">
+						<div class="iconcontainer">
+							<div class="iconsss">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="41"
+									height="41"
+									viewBox="0 0 41 41"
+									fill="none">
+									<path
+										d="M20.5002 37.1562C28.2244 34.4938 33.7304 28.3045 34.594 20.424C34.8331 17.003 34.8135 13.5693 34.5333 10.1509C34.4965 9.6121 34.2601 9.10639 33.8702 8.73265C33.4804 8.35891 32.9651 8.144 32.4252 8.12995C28.9308 8.02232 24.8693 7.43978 21.7311 4.34855C21.4033 4.02488 20.9613 3.84338 20.5006 3.84338C20.04 3.84338 19.598 4.02488 19.2702 4.34855C16.1312 7.43978 12.0696 8.02232 8.57605 8.12995C8.03617 8.144 7.52094 8.35891 7.13109 8.73265C6.74123 9.10639 6.50479 9.6121 6.46797 10.1509C6.18777 13.5688 6.16721 17.003 6.40647 20.424C7.27089 28.3045 12.776 34.4938 20.5002 37.1562Z"
+										stroke="#004760"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+									<path
+										d="M15.1943 20.4847L19.8811 25.1706L29.2232 15.8295"
+										stroke="#004760"
+										stroke-linecap="round"
+										stroke-linejoin="round" />
+								</svg>
+							</div>
+							<h5>Connect With Us</h5>
+						</div>
+						<div class="locationdetial">
+							<div class="iicons">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="34"
+									height="34"
+									viewBox="0 0 24 24">
+									<path
+										fill="#005E88"
+										d="M5 5h13a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3m0 1c-.5 0-.94.17-1.28.47l7.78 5.03l7.78-5.03C18.94 6.17 18.5 6 18 6zm6.5 6.71L3.13 7.28C3.05 7.5 3 7.75 3 8v9a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2V8c0-.25-.05-.5-.13-.72z" />
+								</svg>
+							</div>
+							<p class="text-break">humberto@gordonelectricltd.com</p>
+						</div>
+						<button class="mainBtn"><a href="#"> Contact Humberto </a></button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<footer class="">
+			<div class="row gap-lg-0 gap-md-0 gap-3">
+				<div class="col-12 col-md-6 col-lg-3 firstrow">
+					<img src="./assets/image/whitelog.svg" alt="" />
+					<p>Seamless MEP Solutions for Complex Developments</p>
+				</div>
+				<div class="col-12 col-md-6 col-lg-3 secondrow">
+					<h5>Services</h5>
+					<div class="servies">
+						<a href="./mechanical.html">MECHANICAL</a>
+						<a href="./electrical.html">ELECTRICAL</a>
+						<a href="./plumbing.html">PLUMBING</a>
+						<a href="./fireProtection.html">FIRE PROTECTION </a>
+						<a href="./powerDistribution.html">POWER DISTRIBUTION</a>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 col-lg-3 thridrow">
+					<h5>CONTACT</h5>
+					<p>Phone : 16499464726</p>
+					<p>Email : info@gordonelectricltd.com</p>
+
+					<button
+						class="getintouch-btn btn d-flex justify-content-center align-content-end gap-2"
+						data-bs-toggle="modal"
+						data-bs-target="#contactModal">
+						Get in Touch
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="10"
+							height="10"
+							viewBox="0 0 10 10"
+							fill="none">
+							<path
+								d="M9.87376 0.965C9.79771 0.781737 9.65206 0.636102 9.46876 0.56C9.37861 0.52157 9.28179 0.501185 9.18376 0.5H1.68379C1.48488 0.5 1.29412 0.57902 1.15346 0.719668C1.01281 0.860323 0.933793 1.05109 0.933793 1.25C0.933793 1.44892 1.01281 1.63968 1.15346 1.78033C1.29412 1.92098 1.48488 2 1.68379 2H7.37626L1.15129 8.2175C1.081 8.28725 1.0252 8.3702 0.987126 8.46155C0.949048 8.55298 0.929443 8.651 0.929443 8.75C0.929443 8.849 0.949048 8.94703 0.987126 9.03845C1.0252 9.1298 1.081 9.21275 1.15129 9.2825C1.22101 9.35277 1.30396 9.40858 1.39536 9.44668C1.48675 9.48478 1.58479 9.50435 1.68379 9.50435C1.7828 9.50435 1.88083 9.48478 1.97223 9.44668C2.06362 9.40858 2.14657 9.35277 2.21629 9.2825L8.43376 3.0575V8.75C8.43376 8.9489 8.51281 9.1397 8.65344 9.28033C8.79414 9.42095 8.98486 9.5 9.18376 9.5C9.38274 9.5 9.57346 9.42095 9.71409 9.28033C9.85479 9.1397 9.93376 8.9489 9.93376 8.75V1.25C9.93264 1.15199 9.91224 1.05516 9.87376 0.965Z"
+								fill="white" />
+						</svg>
+					</button>
+				</div>
+				<div class="col-12 col-md-6 col-lg-3 fourthrow">
+					<h5>OFFICE HOURS</h5>
+					<p>We are ready to serve you.</p>
+					<p>Mon-Sat :08am to 12pm</p>
+					<p>
+						Location : Williams Plaza, Old Airport Road, Providenciales, Turks
+						and Caicos Islands
+					</p>
+				</div>
+			</div>
+			<div class="line"></div>
+			<div
+				class="d-flex justify-content-between align-items-center flex-wrap pb-3">
+				<p class="text-center pb-3 mb-0 text-white">
+					&copy; 2024 Gordon's Electric. All rights reserved.
+				</p>
+				<div class="d-flex align-items-center mb-5">
+					<p class="mb-0 me-2 text-white">Follow us on:</p>
+					<div class="soicalmedialinks d-flex gap-2">
+						<a href="https://facebook.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:facebook"></span>
+							</div>
+						</a>
+						<a href="https://instagram.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:instagram"></span>
+							</div>
+						</a>
+						<a href="https://linkedin.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:linkedin"></span>
+							</div>
+						</a>
+						<a href="https://twitter.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:twitter"></span>
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<!-- Bootstrap JS -->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script>
+			// Example form submission handling
+			document
+				.getElementById("contactForm")
+				.addEventListener("submit", function (e) {
+					e.preventDefault();
+					alert("Message sent successfully!");
+					var modal = bootstrap.Modal.getInstance(
+						document.getElementById("contactModal")
+					);
+					modal.hide();
+					this.reset();
+				});
+		</script>
+	</body>
+</html>

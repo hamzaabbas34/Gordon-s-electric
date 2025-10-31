@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Our Porjects</title>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+			rel="stylesheet" />
+		<script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap"
+			rel="stylesheet" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet" />
+		<link rel="stylesheet" href="./style/main.css" />
+
+		<style>
+			.mainImageContainer {
+				width: 100%;
+				min-height: 700px;
+				background-image: linear-gradient(
+						0deg,
+						rgba(15, 15, 15, 0.65) 0%,
+						rgba(15, 15, 15, 0.65) 100%
+					),
+					url("./assets/image/projectheadinImage.png");
+				background-size: cover;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				flex-direction: column;
+				gap: 25px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="followlinkscolor">
+			<div
+				class="followlinks container d-flex justify-content-between flex-wrap py-2">
+				<div class="d-flex align-items-center">
+					<p class="mb-0 me-2">Follow us on:</p>
+					<div class="soicalmedialinks d-flex gap-2">
+						<a href="https://facebook.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:facebook"></span>
+							</div>
+						</a>
+						<a href="https://instagram.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:instagram"></span>
+							</div>
+						</a>
+						<a href="https://linkedin.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:linkedin"></span>
+							</div>
+						</a>
+						<a href="https://twitter.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:twitter"></span>
+							</div>
+						</a>
+					</div>
+				</div>
+
+				<div class="d-flex align-items-center text-white flex-wrap gap-2">
+					<div class="d-flex align-items-center">
+						<div class="icondive me-2">
+							<span class="iconify" data-icon="mdi:email-outline"></span>
+						</div>
+						<a
+							href="mailto:info@gordonelectricltd.com"
+							class="text-white text-decoration-none me-4">
+							info@gordonelectricltd.com
+						</a>
+					</div>
+					<div class="d-flex align-items-center">
+						<div class="icondive me-2">
+							<span class="iconify" data-icon="mdi:phone"></span>
+						</div>
+						<a href="tel:+16499464726" class="text-white text-decoration-none">
+							(649) 946-4726
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Navbar -->
+		<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+			<div class="container">
+				<a class="navbar-brand" href="./index.html">
+					<img src="./assets/image/image 231.svg" alt="Logo" class="logo" />
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarNav"
+					aria-controls="navbarNav"
+					aria-expanded="false"
+					aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<div
+					class="collapse navbar-collapse justify-content-end"
+					id="navbarNav">
+					<ul class="navbar-nav align-items-lg-center">
+						<li class="nav-item">
+							<a class="nav-link" href="./index.html">Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#about">About Us</a>
+						</li>
+						<li class="nav-item dropdown">
+							<a
+								class="nav-link dropdown-toggle"
+								href="#"
+								id="servicesDropdown"
+								role="button"
+								data-bs-toggle="dropdown"
+								aria-expanded="false">
+								Services
+							</a>
+							<ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+								<li>
+									<a class="dropdown-item nav-link" href="./mechanical.html"
+										>Mechanical</a
+									>
+								</li>
+								<li>
+									<a class="dropdown-item nav-link" href="./electrical.html"
+										>Electrical</a
+									>
+								</li>
+								<li>
+									<a class="dropdown-item nav-link" href="./fireProtection.html"
+										>Fire Protection</a
+									>
+								</li>
+								<li>
+									<a class="dropdown-item nav-link" href="./plumbing.html"
+										>Plumbing</a
+									>
+								</li>
+								<li>
+									<a
+										class="dropdown-item nav-link"
+										href="./powerDistribution.html"
+										>Power Distribution</a
+									>
+								</li>
+							</ul>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="./ourteam.html">Our Team</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="./ourproject.html">Projects</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="./contactUs.html">Contact Us</a>
+						</li>
+					</ul>
+
+					<!-- Get in Touch button triggers modal -->
+					<div class="ms-lg-3 mt-3 mt-lg-0">
+						<button
+							class="getintouch-btn btn btn-primary"
+							data-bs-toggle="modal"
+							data-bs-target="#contactModal">
+							Get in Touch
+						</button>
+					</div>
+				</div>
+			</div>
+		</nav>
+		<!-- Contact Modal -->
+		<div
+			class="modal fade"
+			id="contactModal"
+			tabindex="-1"
+			aria-labelledby="contactModalLabel"
+			aria-hidden="true">
+			<div class="modal-dialog modal-dialog-centered">
+				<div class="modal-content">
+					<!-- Modal Header -->
+					<div class="modal-header text-white">
+						<h5 class="modal-title" id="contactModalLabel">Contact Us</h5>
+						<button
+							type="button"
+							class="btn-close btn-close-white"
+							data-bs-dismiss="modal"
+							aria-label="Close"></button>
+					</div>
+
+					<!-- Modal Body -->
+					<div class="modal-body">
+						<form id="contactForm">
+							<!-- Name -->
+							<div class="mb-3">
+								<label for="userName" class="form-label">Full Name</label>
+								<input
+									type="text"
+									class="form-control"
+									id="userName"
+									placeholder="Enter your name"
+									required />
+							</div>
+
+							<!-- Email -->
+							<div class="mb-3">
+								<label for="userEmail" class="form-label">Email Address</label>
+								<input
+									type="email"
+									class="form-control"
+									id="userEmail"
+									placeholder="Enter your email"
+									required />
+							</div>
+
+							<!-- Phone (extra field) -->
+							<div class="mb-3">
+								<label for="userPhone" class="form-label">Phone Number</label>
+								<input
+									type="tel"
+									class="form-control"
+									id="userPhone"
+									placeholder="Enter your phone number" />
+							</div>
+
+							<!-- Message -->
+							<div class="mb-3">
+								<label for="userMessage" class="form-label">Message</label>
+								<textarea
+									class="form-control"
+									id="userMessage"
+									rows="4"
+									placeholder="Write your message here"></textarea>
+							</div>
+						</form>
+					</div>
+
+					<!-- Modal Footer -->
+					<div class="modal-footer">
+						<button
+							type="button"
+							class="btn btn-secondary"
+							data-bs-dismiss="modal">
+							Close
+						</button>
+						<button type="submit" form="contactForm" class="btn bsdfsd">
+							Send Message
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="mainImageContainer">
+			<h2>Our Projects</h2>
+			<p>
+				Our comprehensive range of services is designed to address your unique
+				challenges and drive growth.
+			</p>
+		</div>
+		<div class="MainContainer1">
+			<div class="container">
+				<div class="cardsMainContainer">
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/1.png" alt="" />
+						<h2>The Ritz-Carlton -Providenciales</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/3.png" alt="" />
+						<h2>Rock House</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectheadinImage.png" alt="" />
+						<h2>The Strand Turks and Caicos</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/5.png" alt="" />
+						<h2>Windsong Resort</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/6.png" alt="" />
+						<h2>The Shore Club</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/7.png" alt="" />
+						<h2>Fortis TCI</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/8.png" alt="" />
+						<h2>Beaches – Italian Village</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img
+							src="./assets/image/projectpageImages/Rectangle 34625740.png"
+							alt="" />
+						<h2>The Estates at Grace Bay Club</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/9.png" alt="" />
+						<h2>Club Med Turks and Caicos – Swimming Pool</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/11.png" alt="" />
+						<h2>The Loren Luxury Villas – In Progress</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/10.png" alt="" />
+						<h2>The Point – In progress</h2>
+					</div>
+					<div class="ourProjectCard">
+						<img src="./assets/image/projectpageImages/12.png" alt="" />
+						<h2>Ellipse – Project in Progress</h2>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<footer class="">
+			<div class="row gap-lg-0 gap-md-0 gap-3">
+				<div class="col-12 col-md-6 col-lg-3 firstrow">
+					<img src="./assets/image/whitelog.svg" alt="" />
+					<p>Seamless MEP Solutions for Complex Developments</p>
+				</div>
+				<div class="col-12 col-md-6 col-lg-3 secondrow">
+					<h5>Services</h5>
+					<div class="servies">
+						<a href="./mechanical.html">Mechanical</a>
+						<a href="./electrical.html">Electrical</a>
+						<a href="./plumbing.html">Plumbing</a>
+						<a href="./fireProtection.html">Fire protection</a>
+						<a href="./powerDistribution.html">Power DISTRIBUTION</a>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 col-lg-3 thridrow">
+					<h5>CONTACGET IN TOUCHT</h5>
+					<p>Phone : 16499464726</p>
+					<p>Email : info@gordonelectricltd.com</p>
+					<button
+						class="getintouch-btn btn d-flex justify-content-center align-content-end gap-2"
+						data-bs-toggle="modal"
+						data-bs-target="#contactModal">
+						Get in Touch
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="10"
+							height="10"
+							viewBox="0 0 10 10"
+							fill="none">
+							<path
+								d="M9.87376 0.965C9.79771 0.781737 9.65206 0.636102 9.46876 0.56C9.37861 0.52157 9.28179 0.501185 9.18376 0.5H1.68379C1.48488 0.5 1.29412 0.57902 1.15346 0.719668C1.01281 0.860323 0.933793 1.05109 0.933793 1.25C0.933793 1.44892 1.01281 1.63968 1.15346 1.78033C1.29412 1.92098 1.48488 2 1.68379 2H7.37626L1.15129 8.2175C1.081 8.28725 1.0252 8.3702 0.987126 8.46155C0.949048 8.55298 0.929443 8.651 0.929443 8.75C0.929443 8.849 0.949048 8.94703 0.987126 9.03845C1.0252 9.1298 1.081 9.21275 1.15129 9.2825C1.22101 9.35277 1.30396 9.40858 1.39536 9.44668C1.48675 9.48478 1.58479 9.50435 1.68379 9.50435C1.7828 9.50435 1.88083 9.48478 1.97223 9.44668C2.06362 9.40858 2.14657 9.35277 2.21629 9.2825L8.43376 3.0575V8.75C8.43376 8.9489 8.51281 9.1397 8.65344 9.28033C8.79414 9.42095 8.98486 9.5 9.18376 9.5C9.38274 9.5 9.57346 9.42095 9.71409 9.28033C9.85479 9.1397 9.93376 8.9489 9.93376 8.75V1.25C9.93264 1.15199 9.91224 1.05516 9.87376 0.965Z"
+								fill="white" />
+						</svg>
+					</button>
+				</div>
+				<div class="col-12 col-md-6 col-lg-3 fourthrow">
+					<h5>OFFICE HOURS</h5>
+					<p>We are ready to serve you.</p>
+					<p>Mon-Sat :08am to 12pm</p>
+					<p>
+						Location : Williams Plaza, Old Airport Road, Providenciales, Turks
+						and Caicos Islands
+					</p>
+				</div>
+			</div>
+			<div class="line"></div>
+			<div
+				class="d-flex justify-content-between align-items-center flex-wrap pb-3">
+				<p class="text-center pb-3 mb-0 text-white">
+					&copy; 2024 Gordon's Electric. All rights reserved.
+				</p>
+				<div class="d-flex align-items-center mb-5">
+					<p class="mb-0 me-2 text-white">Follow us on:</p>
+					<div class="soicalmedialinks d-flex gap-2">
+						<a href="https://facebook.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:facebook"></span>
+							</div>
+						</a>
+						<a href="https://instagram.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:instagram"></span>
+							</div>
+						</a>
+						<a href="https://linkedin.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:linkedin"></span>
+							</div>
+						</a>
+						<a href="https://twitter.com" target="_blank">
+							<div class="icondive">
+								<span class="iconify" data-icon="mdi:twitter"></span>
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script>
+			// Example form submission handling
+			document
+				.getElementById("contactForm")
+				.addEventListener("submit", function (e) {
+					e.preventDefault();
+					alert("Message sent successfully!");
+					var modal = bootstrap.Modal.getInstance(
+						document.getElementById("contactModal")
+					);
+					modal.hide();
+					this.reset();
+				});
+		</script>
+	</body>
+</html>
